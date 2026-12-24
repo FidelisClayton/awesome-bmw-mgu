@@ -73,6 +73,7 @@ Labels were checked against each project's own README and manifests on **2026-11
 - [Vizualyse/idrive-apps](https://github.com/Vizualyse/idrive-apps) - **Cast to cluster** puts a stream from your phone on the cluster, the HUD or the centre screen, and gets CarPlay's cluster map through a hook preloaded into CarPlay. Also **Moonlight** game streaming. A tech demo. `🔓 root tool` `✍️ changes the car` `🧪 not car-tested` (bench unit) `ID7`
 - [Impossible43/vlad-mgu-apps](https://github.com/Impossible43/vlad-mgu-apps) - An experimental mirror of the CarPlay Dashboard map. Version 0.1.0 worked on an X3 G01 apart from layout detection and scaling. `📱 app` `🚗 car-tested` (partly) `ID7`
 - [noth4m4d/mgu-hamadstools](https://github.com/noth4m4d/mgu-hamadstools) - AirPlay screen mirroring and Waze Cards. The picture is hidden while driving by default. `🔓 root tool` `📱 app` `❓ untested?` `ID7`
+- [mosherc/bmw-apps](https://github.com/mosherc/bmw-apps) - **Snowfall**: falling snow over the centre screen, the instrument cluster and the HUD that sways with the car's live G-forces and speed. It draws over the stock gauges. HUD snow is parked only by default, and the centre-screen snow hides for the reversing camera. Needs cluster-render. `📱 app` `🔓 root tool` `🚗 car-tested` (2022 X3) `ID7`
 
 ## Driving data and diagnostics
 
